@@ -1,0 +1,10 @@
+.git
+.gitignore
+.venv
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.ipynb
+archive.zip
+combined_hate_speech_dataset.csv
